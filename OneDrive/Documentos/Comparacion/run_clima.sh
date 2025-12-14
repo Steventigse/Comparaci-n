@@ -30,10 +30,10 @@ ejecutar_programa() {
     # Usamos 'python' en lugar de 'python3' para evitar el error 'no se encontr Python'
     if [ "$opcion" == "1" ]; then
         echo -e "\n${VERDE}*** Ejecutando Programación Tradicional... ***${NC}"
-        winpty clima_tradicional.py
+        winpty python clima_tradicional.py
     elif [ "$opcion" == "2" ]; then
         echo -e "\n${VERDE}*** Ejecutando Programación Orientada a Objetos (POO)... ***${NC}"
-        winpty clima_poo.py
+        winpty python clima_poo.py
     elif [ "$opcion" == "0" ]; then
         echo -e "\n${ROJO}Saliendo del gestor. ¡Hasta pronto!${NC}"
         exit 0
